@@ -19,6 +19,9 @@ A compact L-shaped mounting bracket designed in Autodesk Fusion for an HC-SR04-s
 | Sensor center spacing | 26 mm |
 | Mounting hole diameter | 3.3 mm |
 
+## Sensor Datasheet/Parameters
+[HCSR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
+
 ## Engineering Drawing
 
 ![Engineering Drawing](images/engineering-drawing.png)
