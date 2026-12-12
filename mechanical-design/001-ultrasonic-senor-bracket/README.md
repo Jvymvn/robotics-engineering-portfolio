@@ -15,16 +15,23 @@ A compact L-shaped mounting bracket designed in Autodesk Fusion for an HC-SR04-s
 | Depth | 15 mm |
 | Front plate thickness | 2 mm |
 | Base thickness | 1.6 mm |
-| Sensor opening diameter | 16.5 mm |
+| Sensor opening diameter | 16.5 mm (approx.)|
 | Sensor center spacing | 26 mm |
 | Mounting hole diameter | 3.3 mm |
 
-## Sensor Datasheet/Parameters
-[HCSR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
+## Component Reference
+
+
+![HC-SR04 Ultrasonic Sensor](images/hcsr04.png)
+
+**Component:** HC-SR04 Ultrasonic Distance Sensor
+
+**Documentation:** [HCSR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
+
 
 ## Engineering Drawing
 
-![Engineering Drawing](images/engineering-drawing.png)
+![Engineering Drawing](images/engineering-drawing.svg)
 
 [Download Engineering Drawing (PDF)](drawings/engineering-drawing.pdf)
 
@@ -36,6 +43,7 @@ A compact L-shaped mounting bracket designed in Autodesk Fusion for an HC-SR04-s
 - Boolean join and cut operations
 - Sketch plane selection
 - Mechanical mounting design
+- Dimensional measurement using digital calipers
 - Engineering documentation
 
 ## CAD Files
@@ -56,7 +64,8 @@ This project helped me understand how sketch planes, reference geometry, and ext
 
 ## Tools Used
 
-Autodesk Fusion
+- Autodesk Fusion
+- Digital Caliper
 
 ## Project Status
 
